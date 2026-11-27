@@ -85,9 +85,10 @@ export const LabelLayer = forwardRef<LabelLayerHandle>(function LabelLayer(_, re
           const minY = k === 0 ? topInset : col[k - 1].y + col[k - 1].h + 5
           col[k].y = Math.max(col[k].y, minY)
         }
-        // push back up if we ran off the bottom
+        // push back up if we ran off the bottom (the left column stays clear of the colour legend)
+        const bottomPad = side === 'l' ? (compact ? 78 : 82) : 6
         for (let k = col.length - 1; k >= 0; k--) {
-          const maxY = k === col.length - 1 ? H - col[k].h - 6 : col[k + 1].y - col[k].h - 5
+          const maxY = k === col.length - 1 ? H - col[k].h - bottomPad : col[k + 1].y - col[k].h - 5
           col[k].y = Math.min(col[k].y, maxY)
         }
       }

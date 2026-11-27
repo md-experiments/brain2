@@ -9,7 +9,7 @@ An **event log** (left) plays through a scenario: what the person hears, sees, r
 Experiences like *anger* or *remembering* are not located in one place: they are names for patterns of distinct processes running in parallel ([Lindquist et al. 2012](https://doi.org/10.1017/S0140525X11000446); [Barrett 2017](https://doi.org/10.1093/scan/nsw154)). So every activation in the model states **what that region is doing in that moment**:
 
 > **A flash of anger at the driver**
-> Amygdala — *flags emotional relevance* · Locus coeruleus — *releases noradrenaline* · Hypothalamus — *raises heart rate & stress hormones* · Anterior insula — *turns body signals into a feeling* · dACC — *signals alarm & need for control* · OFC — *appraises blame & broken expectations*
+> Amygdala — *flags emotional relevance* · Locus coeruleus — *releases noradrenaline, raising alertness* · Hypothalamus — *raises heart rate & stress hormones* · Anterior insula — *turns body signals into a feeling* · dACC — *signals alarm & need for control* · Lateral OFC — *registers the violated expectation*
 
 Labels on the 3D brain and the event cards always show these component processes, never the umbrella label of the event.
 

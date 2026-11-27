@@ -22,20 +22,20 @@ export const PROFILES: Profile[] = [
     name: 'Highly sensitive person',
     short: 'Highly sensitive',
     description:
-      'High "sensory processing sensitivity" (SPS): a temperament trait in which people notice subtle details, process information deeply and respond strongly to others\' emotions. Around a fifth to a third of people score high.',
-    caveat: 'Based on a small number of fMRI studies with modest sample sizes. SPS is a normal temperament variant, not a disorder.',
-    refs: ['aron1997', 'acevedo2014', 'jagiellowicz2011', 'acevedo2018'],
+      'High "sensory processing sensitivity" (SPS): a temperament trait in which people notice subtle details, process information deeply and respond strongly to others\' emotions. Estimates of how many people score high range from about 20% to 30%, depending on the cut-off.',
+    caveat: 'Based on two small fMRI studies (16 and 18 participants). SPS is a normal temperament variant, not a disorder.',
+    refs: ['aron1997', 'lionetti2018', 'acevedo2014', 'jagiellowicz2011', 'acevedo2018'],
     rules: [
       {
         when: [{ kinds: ['face', 'mentalize', 'emotion'] }, { tags: ['social'] }],
-        gain: { ains: 1.4, vlpfc: 1.3, sma: 1.2, tpj: 1.15, dmpfc: 1.15, psts: 1.15 },
-        note: "Stronger insula, inferior frontal and premotor responses to others' emotional expressions — regions linked to awareness, empathy and preparing to act.",
+        gain: { dacc: 1.2, sma: 1.2, ains: 1.35, vlpfc: 1.3, psts: 1.15, tpj: 1.1, dmpfc: 1.1 },
+        note: "Viewing others' emotional faces, higher sensitivity went with stronger cingulate and premotor activity; for happy and sad faces also insula, inferior frontal and middle temporal regions — linked to awareness, empathy and preparing to act.",
         refs: ['acevedo2014'],
       },
       {
-        when: [{ tags: ['sensory-detail'] }, { kinds: ['see', 'sound'] }],
-        gain: { v2: 1.2, loc: 1.3, ips: 1.25, precuneus: 1.2, belt: 1.15 },
-        note: 'Greater activation of visual association and attention areas when noticing subtle changes in scenes.',
+        when: { tags: ['sensory-detail'] },
+        gain: { loc: 1.3, ips: 1.25, precuneus: 1.2, cerebellum: 1.15 },
+        note: 'When spotting subtle (rather than obvious) changes in visual scenes, higher sensitivity went with more activity in higher-order visual, temporal and parietal areas and the cerebellum.',
         refs: ['jagiellowicz2011'],
       },
     ],
@@ -51,10 +51,10 @@ export const PROFILES: Profile[] = [
     rules: [
       {
         when: [{ valence: 'negative' }, { tags: ['threat', 'uncertainty', 'criticism'] }],
-        gain: { amygdala: 1.55, ains: 1.4, dacc: 1.2, hypothalamus: 1.3, lc: 1.3 },
+        gain: { amygdala: 1.55, ains: 1.4 },
         tauScale: { amygdala: 1.8, ains: 1.5, hypothalamus: 1.6 },
-        note: 'Hyper-reactivity of the amygdala and insula to negative or threatening input, and slower return to baseline.',
-        refs: ['etkin2007', 'stein2007'],
+        note: 'Stronger amygdala and insula responses to negative or threatening input, in anxiety-prone volunteers as well as anxiety disorders. The slower settling is modelled on evidence that worry prolongs physiological stress responses; it is less directly established in brain imaging.',
+        refs: ['stein2007', 'etkin2007', 'brosschot2006'],
       },
       {
         when: { kinds: ['regulate', 'attention', 'decide'] },
@@ -80,14 +80,14 @@ export const PROFILES: Profile[] = [
     description:
       'A habit of repetitively dwelling on negative experiences and their causes ("why did this happen to me?"). Linked to the default-mode network staying engaged and to the subgenual cingulate.',
     caveat: 'Most imaging evidence comes from people with depression, where rumination is common; it is also a normal habit in many people.',
-    refs: ['hamilton2011', 'hamilton2015', 'disner2011'],
+    refs: ['hamilton2011', 'hamilton2015', 'disner2011', 'brosschot2006'],
     rules: [
       {
         when: { valence: 'negative', kinds: ['thought', 'memory', 'emotion'] },
-        gain: { sgacc: 1.5, pcc: 1.3, dmpfc: 1.2 },
+        gain: { sgacc: 1.5, pcc: 1.2, dmpfc: 1.15 },
         tauScale: { pcc: 1.8, sgacc: 1.8, dmpfc: 1.5 },
-        note: 'Self-focused negative thought keeps the default network and subgenual cingulate active for longer.',
-        refs: ['hamilton2011', 'hamilton2015'],
+        note: 'In rumination the subgenual cingulate is more active and more tightly coupled to the default network, which tends to dominate over task-focused networks; negative self-focused thought is modelled as lasting longer.',
+        refs: ['hamilton2015', 'hamilton2011'],
       },
       {
         when: [{ tags: ['criticism', 'negative'] }],
@@ -96,8 +96,8 @@ export const PROFILES: Profile[] = [
           { r: 'sgacc', p: 'lowMood', a: 0.3, d: 3.2, hold: 2.5 },
           { r: 'hippocampus', p: 'patternCompletion', a: 0.25, d: 3.5, hold: 1.5 },
         ],
-        note: 'Negative moments are mentally replayed a few seconds later.',
-        refs: ['hamilton2015'],
+        note: 'Negative moments are mentally replayed (the timing here is illustrative). Repetitive thought like this also prolongs bodily stress responses.',
+        refs: ['hamilton2015', 'brosschot2006'],
       },
       {
         when: { kinds: ['regulate'] },
@@ -118,9 +118,9 @@ export const PROFILES: Profile[] = [
     rules: [
       {
         when: { valence: 'negative' },
-        gain: { amygdala: 0.72, ains: 0.82, hypothalamus: 0.8, lc: 0.85 },
-        tauScale: { amygdala: 0.65, ains: 0.75, hypothalamus: 0.7 },
-        note: 'Negative events are reframed early, so threat and arousal responses are smaller and settle faster.',
+        gain: { amygdala: 0.72, ains: 0.82 },
+        tauScale: { amygdala: 0.65, ains: 0.75 },
+        note: 'Reappraisal reliably reduces amygdala responses, and in some studies insula responses, with prefrontal engagement starting early. Here it is applied as a habitual, early reframe, so these responses are smaller and settle faster.',
         refs: ['buhle2014', 'goldin2008'],
       },
       {

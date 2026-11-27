@@ -158,7 +158,7 @@ export function AboutModal() {
 
           <h3>Different people</h3>
           <p>
-            Profiles adjust how strongly and how long specific processes respond, based on group-level differences (for example, larger and longer amygdala responses in high trait anxiety). They
+            Profiles adjust how strongly and how long specific processes respond, based on group-level differences (for example, larger amygdala and insula responses in high trait anxiety). Where a difference is a modelling assumption rather than a direct finding — such as how long a response lasts — the profile note says so. Profiles
             describe tendencies across study samples, not individuals, and are not diagnostic.
           </p>
 

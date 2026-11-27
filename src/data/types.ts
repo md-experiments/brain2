@@ -122,7 +122,7 @@ export type EventKind =
   | 'reward' | 'attention' | 'decide' | 'regulate' | 'move'
 
 export type EmotionLabel =
-  | 'fear' | 'anxiety' | 'sadness' | 'shame' | 'hurt' | 'anger' | 'joy' | 'warmth'
+  | 'fear' | 'anxiety' | 'sadness' | 'shame' | 'guilt' | 'hurt' | 'anger' | 'joy' | 'warmth'
   | 'relief' | 'surprise' | 'disgust' | 'nostalgia' | 'empathy' | 'pride' | 'calm'
 
 export interface EmotionInfo {
@@ -156,6 +156,8 @@ export interface ScenarioEvent {
   replaceTemplate?: boolean
   /** Short explanation of the neuroscience of this moment. */
   why?: string
+  /** Sources for `why` (shown before the kind's and emotion's general sources). */
+  refs?: string[]
   /** Show this event only for these profiles. */
   only?: string[]
   /** Hide this event for these profiles. */

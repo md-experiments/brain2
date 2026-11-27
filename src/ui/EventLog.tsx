@@ -139,7 +139,7 @@ function EventCard({
         : 'Happening in parallel, in order of onset:'
 
   const why = e.why ?? kind.about
-  const cites = [...kind.refs, ...(e.emotion ? EMOTIONS[e.emotion.label].refs : [])]
+  const cites = [...(e.refs ?? []), ...kind.refs, ...(e.emotion ? EMOTIONS[e.emotion.label].refs : [])]
 
   return (
     <article className={`event${current ? ' is-current' : ''}${row.onlyOther ? ' is-other' : ''}`} style={{ ['--ev' as string]: color }}>

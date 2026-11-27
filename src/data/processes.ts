@@ -14,6 +14,7 @@
 export const PROCESSES = {
   // Relay & early sensory
   relay: 'relays sensory input to cortex',
+  motorRelay: 'relays motor-loop signals to cortex',
   soundFeatures: 'analyses pitch & timing',
   soundPatterns: 'groups sounds into patterns',
   voice: 'recognises the voice & its tone',
@@ -32,6 +33,7 @@ export const PROCESSES = {
   mouthFeel: 'senses texture in the mouth',
   touch: 'maps the touch onto the body',
   bodySignals: 'registers heartbeat, breath & gut signals',
+  affectiveTouch: 'registers gentle, pleasant touch',
   painIntensity: 'codes where & how strong the pain is',
 
   // Language
@@ -62,19 +64,22 @@ export const PROCESSES = {
   // Salience, arousal, body
   relevance: 'flags emotional relevance',
   threat: 'detects potential threat',
-  alerting: 'releases noradrenaline: alert!',
+  alerting: 'releases noradrenaline, raising alertness',
   salience: 'marks this as important',
   feeling: 'turns body signals into a feeling',
   autonomic: 'raises heart rate & stress hormones',
+  bodyChange: 'shifts heart rate, breathing & hormones',
   defence: 'prepares freeze / flight, modulates pain',
   alarm: 'signals alarm & need for control',
   unpleasantness: 'codes how unpleasant it is',
+  painOverlap: 'responds as it does to physical pain',
   worry: 'anticipates what could go wrong',
-  lowMood: 'lowers mood, pulls inward',
+  lowMood: 'signals low mood & withdrawal',
   emotionalAppraisal: 'appraises emotional meaning',
-  blameAppraisal: 'appraises blame & broken expectations',
+  violation: 'registers the violated expectation',
   selfEvaluation: "judges yourself through others' eyes",
-  sharedFeeling: 'mirrors their feeling in your body',
+  selfBlame: 'registers self-blame',
+  sharedFeeling: 'resonates with their feeling',
   novelty: 'registers novelty',
   reorienting: 'reorients attention to the unexpected',
   interrupting: 'interrupts the current focus',
@@ -83,10 +88,10 @@ export const PROCESSES = {
   dmnQuiet: 'quiets: attention is on the outside world',
 
   // Value & reward
-  dopamine: 'dopamine: better than expected',
+  dopamine: 'sends a dopamine reward signal',
   wanting: 'anticipates reward ("wanting")',
   savouring: 'registers the pleasure of it',
-  pleasantness: 'judges how pleasant it is',
+  pleasantness: 'judges how pleasant or unpleasant it is',
   value: 'computes personal value',
   safety: 'signals safety',
 
@@ -102,6 +107,7 @@ export const PROCESSES = {
   options: 'holds the options in mind',
   conflict: 'weighs conflicting options',
   reappraisal: 'reinterprets the situation',
+  rerepresent: 're-represents what the situation means',
   labelling: 'puts the feeling into words',
 
   // Memory

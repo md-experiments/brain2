@@ -57,6 +57,7 @@ describe('content integrity', () => {
       p.refs.forEach((x) => cited.add(x))
       p.rules.forEach((r) => r.refs.forEach((x) => cited.add(x)))
     })
+    SCENARIOS.forEach((sc) => sc.events.forEach((e) => (e.refs ?? []).forEach((x) => cited.add(x))))
     for (const id of cited) expect(REFERENCES[id], id).toBeDefined()
   })
 

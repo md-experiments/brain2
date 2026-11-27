@@ -36,7 +36,8 @@ function applyUrlState() {
   if (h === 'L' || h === 'R' || h === 'both') st.hemi = h
   if (q.get('glass')) st.glass = true
   if (q.get('mode') === 'process') st.colorMode = 'process'
-  if (q.get('play')) st.playing = true
+  const play = q.get('play')
+  if (play !== null) st.playing = play !== '0' && play !== 'false'
   const tab = q.get('tab')
   if (tab === 'events' || tab === 'regions' || tab === 'person') st.mobileTab = tab
   useApp.setState(st)
