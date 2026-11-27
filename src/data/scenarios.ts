@@ -108,8 +108,8 @@ export const SCENARIOS: Scenario[] = [
         text: 'Breathe. Sam isn\'t attacking — they\'re telling you they were hurt.',
         why: 'Reappraisal recruits dorsolateral and ventrolateral PFC; across studies, the most reliable downstream effect is a smaller amygdala response.',
         variants: {
-          anxious: { text: 'Trying to calm down — it\'s hard to think straight.', intensity: 0.65 },
-          ruminative: { text: 'Trying to focus on Sam, but the thought keeps looping back.', intensity: 0.7 },
+          anxious: { text: 'Trying to calm down — it\'s hard to think straight.' },
+          ruminative: { text: 'Trying to focus on Sam, but the thought keeps looping back.' },
           regulator: { intensity: 1.2 },
         },
       },
@@ -144,7 +144,8 @@ export const SCENARIOS: Scenario[] = [
         id: 'c18', t: 60.5, kind: 'emotion',
         emotion: { label: 'relief', valence: 0.6, arousal: 0.35 },
         text: 'Relief. The tension drains away.',
-        why: 'vmPFC and pregenual cingulate signal safety while amygdala, locus coeruleus and hypothalamus activity subside.',
+        why: 'vmPFC signals safety and the pregenual cingulate helps damp the alarm, while amygdala, locus coeruleus and hypothalamus activity subside. Relief also engages the nucleus accumbens, like other rewards.',
+        refs: ['leknes2011', 'etkin2011'],
         variants: {
           anxious: { text: 'Relief — though part of you is still replaying what you said.', add: [{ r: 'amygdala', p: 'threat', a: 0.3, hold: 3 }] },
         },
@@ -153,7 +154,8 @@ export const SCENARIOS: Scenario[] = [
         id: 'c19', t: 64, kind: 'emotion', tags: ['social'],
         emotion: { label: 'warmth', valence: 0.8, arousal: 0.4 },
         text: 'Warmth — the friendship feels closer, not further apart.',
-        why: 'Feeling socially connected engages valuation circuitry (ventral striatum, vmPFC) that overlaps with other kinds of reward.',
+        why: 'Social warmth engages the ventral striatum, as other rewards do, and the middle insula, which also responds to physical warmth; vmPFC adds its general valuation signal.',
+        refs: ['inagaki2013', 'bartra2013'],
       },
       {
         id: 'c20', t: 68, kind: 'memory', replaceTemplate: true,
@@ -162,7 +164,7 @@ export const SCENARIOS: Scenario[] = [
         refs: ['mcgaugh2004'],
         add: [
           { r: 'hippocampus', p: 'encoding', a: 0.75 },
-          { r: 'mtl', p: 'context', a: 0.5, d: 0.1 },
+          { r: 'mtl', p: 'contextEncoding', a: 0.5, d: 0.1 },
           { r: 'amygdala', p: 'memoryBoost', a: 0.45, d: 0.2 },
         ],
       },
@@ -266,8 +268,8 @@ export const SCENARIOS: Scenario[] = [
       {
         id: 'n16', t: 52, kind: 'hear', speaker: 'Someone', tags: ['self', 'novel', 'social'],
         text: '“Alex!” — your name, from across the platform.',
-        why: 'Your own name is unusually salient: in classic experiments about a third of people noticed it in a conversation they were told to ignore (the "cocktail-party" effect). Hearing it engages medial prefrontal self-related regions.',
-        refs: ['moray1959', 'conway2001', 'perrin2005'],
+        why: 'Your own name is unusually salient: in classic experiments about a third of people noticed it in a conversation they were told to ignore (the "cocktail-party" effect). Being called by name engages medial prefrontal (paracingulate) and temporal-pole regions involved in thinking about other people\'s intentions.',
+        refs: ['moray1959', 'conway2001', 'kampe2003'],
         add: [{ r: 'dmpfc', p: 'selfRelevance', a: 0.25, d: 0.2 }],
       },
       {
@@ -345,7 +347,7 @@ export const SCENARIOS: Scenario[] = [
       {
         id: 'w9', t: 29, kind: 'sound', tags: ['novel', 'threat'],
         text: 'A dog barks sharply right behind you.',
-        why: 'A sudden loud sound triggers a fast arousal response (locus coeruleus, amygdala) before you know what it is.',
+        why: 'A sudden loud sound triggers a brainstem startle reflex before you know what it is; the locus coeruleus and amygdala raise arousal and attention.',
       },
       {
         id: 'w10', t: 29.6, kind: 'emotion', tags: ['threat'],
@@ -387,9 +389,9 @@ export const SCENARIOS: Scenario[] = [
       },
       {
         id: 'w17', t: 50, kind: 'touch',
-        text: 'The dog nudges your hand; soft fur.',
+        text: 'The dog brushes past your bare forearm; soft fur.',
         emotion: { label: 'warmth', valence: 0.7, arousal: 0.3 },
-        why: 'Gentle touch reaches somatosensory cortex and, via slow C-tactile nerve fibres, the posterior insula, which is linked to its pleasant, emotional quality.',
+        why: 'Gentle stroking of hairy skin reaches somatosensory cortex and, via slow C-tactile nerve fibres, the posterior insula, which is linked to its pleasant, emotional quality.',
         refs: ['olausson2002'],
         add: [{ r: 'pins', p: 'affectiveTouch', a: 0.4, d: 0.15 }],
       },
@@ -420,7 +422,7 @@ export const SCENARIOS: Scenario[] = [
       {
         id: 'b3', t: 7, kind: 'see', tags: ['threat', 'novel'],
         text: 'A car door swings open right in front of you.',
-        why: 'Motion area MT detects the sudden movement; the amygdala responds to threat within a fraction of a second. Whether a fast subcortical route contributes is debated.',
+        why: 'Motion area MT detects the sudden movement and the amygdala flags the threat. Intracranial recordings show amygdala responses to fearful faces from ~74 ms; how fast it responds to other threats, and whether a subcortical shortcut is involved, is less clear.',
         refs: ['mendezbertolo2016', 'pessoa2010'],
         add: [{ r: 'mt', p: 'motion', a: 0.6, d: 0 }],
       },
@@ -459,7 +461,7 @@ export const SCENARIOS: Scenario[] = [
         id: 'b9', t: 19, kind: 'regulate',
         text: '“I\'m okay. It was a mistake, not an attack.”',
         variants: {
-          anxious: { text: 'Trying to calm down, but you keep imagining what could have happened.', intensity: 0.6 },
+          anxious: { text: 'Trying to calm down, but you keep imagining what could have happened.' },
           regulator: { intensity: 1.25 },
         },
       },
@@ -498,7 +500,7 @@ export const SCENARIOS: Scenario[] = [
         add: [
           { r: 'hippocampus', p: 'encoding', a: 0.8 },
           { r: 'amygdala', p: 'memoryBoost', a: 0.5, d: 0.1 },
-          { r: 'mtl', p: 'context', a: 0.45, d: 0.1 },
+          { r: 'mtl', p: 'contextEncoding', a: 0.45, d: 0.1 },
           { r: 'rsc', p: 'whereItHappened', a: 0.35, d: 0.2 },
         ],
       },

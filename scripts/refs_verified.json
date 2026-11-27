@@ -1614,5 +1614,47 @@
     "pmid": "17488212",
     "changes": [],
     "source": "Europe PMC / Crossref, factuality audit"
+  },
+  {
+    "id": "ray2005",
+    "status": "ok",
+    "authors": "Ray RD, Ochsner KN, Cooper JC, et al.",
+    "year": 2005,
+    "title": "Individual differences in trait rumination and the neural systems supporting cognitive reappraisal",
+    "journal": "Cogn Affect Behav Neurosci",
+    "volume": "5",
+    "pages": "156–168",
+    "doi": "10.3758/CABN.5.2.156",
+    "pmid": "16180622",
+    "changes": [],
+    "source": "Europe PMC / Crossref, factuality audit"
+  },
+  {
+    "id": "drabant2009",
+    "status": "ok",
+    "authors": "Drabant EM, McRae K, Manuck SB, et al.",
+    "year": 2009,
+    "title": "Individual differences in typical reappraisal use predict amygdala and prefrontal responses",
+    "journal": "Biol Psychiatry",
+    "volume": "65",
+    "pages": "367–373",
+    "doi": "10.1016/j.biopsych.2008.09.007",
+    "pmid": "18930182",
+    "changes": [],
+    "source": "Europe PMC / Crossref, factuality audit"
+  },
+  {
+    "id": "kampe2003",
+    "status": "ok",
+    "authors": "Kampe KK, Frith CD, Frith U",
+    "year": 2003,
+    "title": "\"Hey John\": signals conveying communicative intention toward the self activate brain regions associated with \"mentalizing,\" regardless of modality",
+    "journal": "J Neurosci",
+    "volume": "23",
+    "pages": "5258–5263",
+    "doi": "10.1523/JNEUROSCI.23-12-05258.2003",
+    "pmid": "12832550",
+    "changes": [],
+    "source": "Europe PMC / Crossref, factuality audit"
   }
 ]

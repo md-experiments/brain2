@@ -27,9 +27,9 @@ export const PROFILES: Profile[] = [
     refs: ['aron1997', 'lionetti2018', 'acevedo2014', 'jagiellowicz2011', 'acevedo2018'],
     rules: [
       {
-        when: [{ kinds: ['face', 'mentalize', 'emotion'] }, { tags: ['social'] }],
+        when: [{ kinds: ['face', 'mentalize'] }, { tags: ['social'] }],
         gain: { dacc: 1.2, sma: 1.2, ains: 1.35, vlpfc: 1.3, psts: 1.15, tpj: 1.1, dmpfc: 1.1 },
-        note: "Viewing others' emotional faces, higher sensitivity went with stronger cingulate and premotor activity; for happy and sad faces also insula, inferior frontal and middle temporal regions — linked to awareness, empathy and preparing to act.",
+        note: "Viewing others' emotional faces, higher sensitivity went with stronger cingulate and premotor activity; for happy and sad faces also insula, inferior frontal and middle temporal regions — linked to awareness, empathy, self–other processing and preparing to act. (One study of 18 people viewing photos of faces; applied here to social moments.)",
         refs: ['acevedo2014'],
       },
       {
@@ -45,7 +45,7 @@ export const PROFILES: Profile[] = [
     name: 'High trait anxiety',
     short: 'Anxious',
     description:
-      'A stable tendency to experience worry and to perceive situations as threatening. Associated with stronger and longer-lasting threat responses and weaker prefrontal control of attention.',
+      'A stable tendency to experience worry and to perceive situations as threatening. Associated with stronger threat responses, worry that keeps the body\'s stress response going, and weaker prefrontal control of attention.',
     caveat: 'Findings come from both anxiety-prone healthy volunteers and clinical anxiety disorders; effect sizes vary across studies.',
     refs: ['etkin2007', 'stein2007', 'bishop2007', 'bishop2009'],
     rules: [
@@ -57,10 +57,10 @@ export const PROFILES: Profile[] = [
         refs: ['stein2007', 'etkin2007', 'brosschot2006'],
       },
       {
-        when: { kinds: ['regulate', 'attention', 'decide'] },
+        when: { kinds: ['attention'] },
         gain: { dlpfc: 0.72, vlpfc: 0.8 },
-        note: 'Reduced recruitment of lateral prefrontal cortex when attention must be controlled — making it harder to disengage from threat.',
-        refs: ['bishop2009', 'bishop2007'],
+        note: 'When a task left spare attention, higher trait anxiety went with weaker lateral prefrontal recruitment to filter out distractors, even without any threat present.',
+        refs: ['bishop2009'],
       },
       {
         when: { tags: ['uncertainty'] },
@@ -80,7 +80,7 @@ export const PROFILES: Profile[] = [
     description:
       'A habit of repetitively dwelling on negative experiences and their causes ("why did this happen to me?"). Linked to the default-mode network staying engaged and to the subgenual cingulate.',
     caveat: 'Most imaging evidence comes from people with depression, where rumination is common; it is also a normal habit in many people.',
-    refs: ['hamilton2011', 'hamilton2015', 'disner2011', 'brosschot2006'],
+    refs: ['hamilton2015', 'hamilton2011', 'ray2005', 'disner2011', 'brosschot2006'],
     rules: [
       {
         when: { valence: 'negative', kinds: ['thought', 'memory', 'emotion'] },
@@ -100,10 +100,10 @@ export const PROFILES: Profile[] = [
         refs: ['hamilton2015', 'brosschot2006'],
       },
       {
-        when: { kinds: ['regulate'] },
-        gain: { dlpfc: 0.85, vlpfc: 0.85 },
-        note: 'Reappraisal is engaged less effectively.',
-        refs: ['disner2011'],
+        when: { valence: 'negative', kinds: ['thought', 'memory'] },
+        gain: { amygdala: 1.2 },
+        note: 'Trait rumination went with larger amygdala increases when people dwelt on negative interpretations of a situation.',
+        refs: ['ray2005'],
       },
     ],
   },
@@ -113,21 +113,21 @@ export const PROFILES: Profile[] = [
     short: 'Reappraiser',
     description:
       'Someone who habitually and quickly reinterprets difficult situations. Reappraisal reliably recruits lateral prefrontal cortex and reduces amygdala activity.',
-    caveat: 'Modelled on the effects of instructed reappraisal in experiments, applied here as a habitual tendency.',
-    refs: ['ochsner2002', 'buhle2014', 'goldin2008'],
+    caveat: 'Based on instructed-reappraisal experiments and one study of habitual reappraisal (56 women); how fast responses settle is modelled.',
+    refs: ['drabant2009', 'ochsner2002', 'buhle2014', 'goldin2008'],
     rules: [
       {
         when: { valence: 'negative' },
         gain: { amygdala: 0.72, ains: 0.82 },
         tauScale: { amygdala: 0.65, ains: 0.75 },
-        note: 'Reappraisal reliably reduces amygdala responses, and in some studies insula responses, with prefrontal engagement starting early. Here it is applied as a habitual, early reframe, so these responses are smaller and settle faster.',
-        refs: ['buhle2014', 'goldin2008'],
+        note: 'People who habitually reappraise show smaller amygdala and larger prefrontal and parietal responses to negative faces; instructed reappraisal also reduces amygdala (and in some studies insula) responses. Settling faster is a modelling assumption.',
+        refs: ['drabant2009', 'buhle2014', 'goldin2008'],
       },
       {
         when: { kinds: ['regulate'] },
         gain: { dlpfc: 1.3, vlpfc: 1.35, dmpfc: 1.2 },
         note: 'Stronger engagement of the reappraisal network.',
-        refs: ['ochsner2002', 'buhle2014'],
+        refs: ['drabant2009', 'buhle2014'],
       },
     ],
   },
