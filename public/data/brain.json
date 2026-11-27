@@ -1,0 +1,551 @@
+{
+ "version": 2,
+ "space": "fsaverage surface RAS (mm, ~MNI305)",
+ "source": "FreeSurfer fsaverage (pial/inflated ico6, aparc, Yeo2011 7-network, BA labels, aseg)",
+ "posScale": 0.02,
+ "byteLength": 2367696,
+ "fourthVentricle": [
+  0.54,
+  -46.56,
+  -33.22
+ ],
+ "labelNames": {
+  "aparc": [
+   "unknown",
+   "bankssts",
+   "caudalanteriorcingulate",
+   "caudalmiddlefrontal",
+   "corpuscallosum",
+   "cuneus",
+   "entorhinal",
+   "fusiform",
+   "inferiorparietal",
+   "inferiortemporal",
+   "isthmuscingulate",
+   "lateraloccipital",
+   "lateralorbitofrontal",
+   "lingual",
+   "medialorbitofrontal",
+   "middletemporal",
+   "parahippocampal",
+   "paracentral",
+   "parsopercularis",
+   "parsorbitalis",
+   "parstriangularis",
+   "pericalcarine",
+   "postcentral",
+   "posteriorcingulate",
+   "precentral",
+   "precuneus",
+   "rostralanteriorcingulate",
+   "rostralmiddlefrontal",
+   "superiorfrontal",
+   "superiorparietal",
+   "superiortemporal",
+   "supramarginal",
+   "frontalpole",
+   "temporalpole",
+   "transversetemporal",
+   "insula"
+  ],
+  "yeo": [
+   "FreeSurfer_Defined_Medial_Wall",
+   "7Networks_1",
+   "7Networks_2",
+   "7Networks_3",
+   "7Networks_4",
+   "7Networks_5",
+   "7Networks_6",
+   "7Networks_7"
+  ],
+  "ba": [
+   "none",
+   "V1",
+   "V2",
+   "MT",
+   "BA44",
+   "BA45",
+   "BA4a",
+   "BA4p",
+   "BA6",
+   "BA3a",
+   "BA3b",
+   "BA1",
+   "BA2"
+  ]
+ },
+ "meshes": [
+  {
+   "id": "cortex_L",
+   "kind": "cortex",
+   "structure": "cortex",
+   "hemi": "L",
+   "vertexCount": 40962,
+   "attributes": {
+    "position": {
+     "offset": 0,
+     "type": "delta16",
+     "length": 122886,
+     "stride": 3
+    },
+    "inflated": {
+     "offset": 245772,
+     "type": "delta16",
+     "length": 122886,
+     "stride": 3
+    },
+    "index": {
+     "offset": 491544,
+     "type": "delta16",
+     "length": 245760,
+     "stride": 1
+    },
+    "sulc": {
+     "offset": 983064,
+     "type": "i8",
+     "length": 40962
+    },
+    "aparc": {
+     "offset": 1024028,
+     "type": "u8",
+     "length": 40962
+    },
+    "yeo": {
+     "offset": 1064992,
+     "type": "u8",
+     "length": 40962
+    },
+    "ba": {
+     "offset": 1105956,
+     "type": "u8",
+     "length": 40962
+    }
+   }
+  },
+  {
+   "id": "cortex_R",
+   "kind": "cortex",
+   "structure": "cortex",
+   "hemi": "R",
+   "vertexCount": 40962,
+   "attributes": {
+    "position": {
+     "offset": 1146920,
+     "type": "delta16",
+     "length": 122886,
+     "stride": 3
+    },
+    "inflated": {
+     "offset": 1392692,
+     "type": "delta16",
+     "length": 122886,
+     "stride": 3
+    },
+    "index": {
+     "offset": 491544,
+     "type": "delta16",
+     "length": 245760,
+     "stride": 1
+    },
+    "sulc": {
+     "offset": 1638464,
+     "type": "i8",
+     "length": 40962
+    },
+    "aparc": {
+     "offset": 1679428,
+     "type": "u8",
+     "length": 40962
+    },
+    "yeo": {
+     "offset": 1720392,
+     "type": "u8",
+     "length": 40962
+    },
+    "ba": {
+     "offset": 1761356,
+     "type": "u8",
+     "length": 40962
+    }
+   }
+  },
+  {
+   "id": "cerebellum_B",
+   "kind": "sub",
+   "structure": "cerebellum",
+   "hemi": "B",
+   "vertexCount": 13002,
+   "attributes": {
+    "position": {
+     "offset": 1802320,
+     "type": "delta16",
+     "length": 39006,
+     "stride": 3
+    },
+    "index": {
+     "offset": 1880332,
+     "type": "delta16",
+     "length": 78000,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "brainstem_B",
+   "kind": "sub",
+   "structure": "brainstem",
+   "hemi": "B",
+   "vertexCount": 3502,
+   "attributes": {
+    "position": {
+     "offset": 2036332,
+     "type": "delta16",
+     "length": 10506,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2057344,
+     "type": "delta16",
+     "length": 21000,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "thalamus_L",
+   "kind": "sub",
+   "structure": "thalamus",
+   "hemi": "L",
+   "vertexCount": 1302,
+   "attributes": {
+    "position": {
+     "offset": 2099344,
+     "type": "delta16",
+     "length": 3906,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2107156,
+     "type": "delta16",
+     "length": 7800,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "thalamus_R",
+   "kind": "sub",
+   "structure": "thalamus",
+   "hemi": "R",
+   "vertexCount": 1302,
+   "attributes": {
+    "position": {
+     "offset": 2122756,
+     "type": "delta16",
+     "length": 3906,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2130568,
+     "type": "delta16",
+     "length": 7800,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "caudate_L",
+   "kind": "sub",
+   "structure": "caudate",
+   "hemi": "L",
+   "vertexCount": 1002,
+   "attributes": {
+    "position": {
+     "offset": 2146168,
+     "type": "delta16",
+     "length": 3006,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2152180,
+     "type": "delta16",
+     "length": 6000,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "caudate_R",
+   "kind": "sub",
+   "structure": "caudate",
+   "hemi": "R",
+   "vertexCount": 1002,
+   "attributes": {
+    "position": {
+     "offset": 2164180,
+     "type": "delta16",
+     "length": 3006,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2170192,
+     "type": "delta16",
+     "length": 6000,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "putamen_L",
+   "kind": "sub",
+   "structure": "putamen",
+   "hemi": "L",
+   "vertexCount": 1102,
+   "attributes": {
+    "position": {
+     "offset": 2182192,
+     "type": "delta16",
+     "length": 3306,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2188804,
+     "type": "delta16",
+     "length": 6600,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "putamen_R",
+   "kind": "sub",
+   "structure": "putamen",
+   "hemi": "R",
+   "vertexCount": 1102,
+   "attributes": {
+    "position": {
+     "offset": 2202004,
+     "type": "delta16",
+     "length": 3306,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2208616,
+     "type": "delta16",
+     "length": 6600,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "pallidum_L",
+   "kind": "sub",
+   "structure": "pallidum",
+   "hemi": "L",
+   "vertexCount": 602,
+   "attributes": {
+    "position": {
+     "offset": 2221816,
+     "type": "delta16",
+     "length": 1806,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2225428,
+     "type": "delta16",
+     "length": 3600,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "pallidum_R",
+   "kind": "sub",
+   "structure": "pallidum",
+   "hemi": "R",
+   "vertexCount": 602,
+   "attributes": {
+    "position": {
+     "offset": 2232628,
+     "type": "delta16",
+     "length": 1806,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2236240,
+     "type": "delta16",
+     "length": 3600,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "hippocampus_L",
+   "kind": "sub",
+   "structure": "hippocampus",
+   "hemi": "L",
+   "vertexCount": 1302,
+   "attributes": {
+    "position": {
+     "offset": 2243440,
+     "type": "delta16",
+     "length": 3906,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2251252,
+     "type": "delta16",
+     "length": 7800,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "hippocampus_R",
+   "kind": "sub",
+   "structure": "hippocampus",
+   "hemi": "R",
+   "vertexCount": 1302,
+   "attributes": {
+    "position": {
+     "offset": 2266852,
+     "type": "delta16",
+     "length": 3906,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2274664,
+     "type": "delta16",
+     "length": 7800,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "amygdala_L",
+   "kind": "sub",
+   "structure": "amygdala",
+   "hemi": "L",
+   "vertexCount": 802,
+   "attributes": {
+    "position": {
+     "offset": 2290264,
+     "type": "delta16",
+     "length": 2406,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2295076,
+     "type": "delta16",
+     "length": 4800,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "amygdala_R",
+   "kind": "sub",
+   "structure": "amygdala",
+   "hemi": "R",
+   "vertexCount": 802,
+   "attributes": {
+    "position": {
+     "offset": 2304676,
+     "type": "delta16",
+     "length": 2406,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2309488,
+     "type": "delta16",
+     "length": 4800,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "accumbens_L",
+   "kind": "sub",
+   "structure": "accumbens",
+   "hemi": "L",
+   "vertexCount": 452,
+   "attributes": {
+    "position": {
+     "offset": 2319088,
+     "type": "delta16",
+     "length": 1356,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2321800,
+     "type": "delta16",
+     "length": 2700,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "accumbens_R",
+   "kind": "sub",
+   "structure": "accumbens",
+   "hemi": "R",
+   "vertexCount": 452,
+   "attributes": {
+    "position": {
+     "offset": 2327200,
+     "type": "delta16",
+     "length": 1356,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2329912,
+     "type": "delta16",
+     "length": 2700,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "ventraldc_L",
+   "kind": "sub",
+   "structure": "ventraldc",
+   "hemi": "L",
+   "vertexCount": 900,
+   "attributes": {
+    "position": {
+     "offset": 2335312,
+     "type": "delta16",
+     "length": 2700,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2340712,
+     "type": "delta16",
+     "length": 5400,
+     "stride": 1
+    }
+   }
+  },
+  {
+   "id": "ventraldc_R",
+   "kind": "sub",
+   "structure": "ventraldc",
+   "hemi": "R",
+   "vertexCount": 899,
+   "attributes": {
+    "position": {
+     "offset": 2351512,
+     "type": "delta16",
+     "length": 2697,
+     "stride": 3
+    },
+    "index": {
+     "offset": 2356908,
+     "type": "delta16",
+     "length": 5394,
+     "stride": 1
+    }
+   }
+  }
+ ]
+}

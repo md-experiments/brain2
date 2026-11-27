@@ -1,0 +1,62 @@
+import {
+  Activity,
+  AudioLines,
+  BookOpenText,
+  Crosshair,
+  Ear,
+  Eye,
+  Hand,
+  HeartPulse,
+  History,
+  MessageCircleDashed,
+  MessageSquareText,
+  Music,
+  PersonStanding,
+  ScanFace,
+  ShieldAlert,
+  SlidersHorizontal,
+  Sparkle,
+  Split,
+  TrendingUp,
+  UserRound,
+  UsersRound,
+  Utensils,
+  Wind,
+  Zap,
+  type LucideIcon,
+} from 'lucide-react'
+import type { EventKind, EventTag } from '../data/types'
+
+export const KIND_ICON: Record<EventKind, LucideIcon> = {
+  hear: Ear,
+  speak: MessageSquareText,
+  read: BookOpenText,
+  see: Eye,
+  face: ScanFace,
+  sound: AudioLines,
+  music: Music,
+  smell: Wind,
+  taste: Utensils,
+  touch: Hand,
+  pain: Zap,
+  body: Activity,
+  thought: MessageCircleDashed,
+  mentalize: UsersRound,
+  memory: History,
+  emotion: HeartPulse,
+  reward: TrendingUp,
+  attention: Crosshair,
+  decide: Split,
+  regulate: SlidersHorizontal,
+  move: PersonStanding,
+}
+
+export const TAG_FLAG: Partial<Record<EventTag, { label: string; icon: LucideIcon }>> = {
+  social: { label: 'Social', icon: UsersRound },
+  threat: { label: 'Threat', icon: ShieldAlert },
+  self: { label: 'Self-related', icon: UserRound },
+  novel: { label: 'Unexpected', icon: Sparkle },
+  criticism: { label: 'Criticism', icon: ShieldAlert },
+}
+
+export { HeartPulse, History }
